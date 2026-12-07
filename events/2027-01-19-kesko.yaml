@@ -1,0 +1,13 @@
+title: Meetup at Kesko
+start: 2027-01-19 17:30
+end: 2027-01-19 20:30
+venue:
+  name: Kesko
+  url: https://www.kesko.fi/
+  # address: TBD
+# No registration url = RSVPs not open yet (page + JSON-LD say so).
+# Uncomment when registration opens:
+# registration:
+#   url: https://www.meetup.com/pydatahelsinki/events/NNNNNNNNN/
+#   platform: Meetup
+talks: []
