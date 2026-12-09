@@ -10,4 +10,12 @@ venue:
 # registration:
 #   url: https://www.meetup.com/pydatahelsinki/events/NNNNNNNNN/
 #   platform: Meetup
-talks: []
+talks:
+  - title: Talk by Kesko (speaker and title TBA)
+  - speaker: Babäk Firoozi Fooladi
+    speaker_url: https://babakfi.foo/
+    title: Fantastic GIS data and where to find them
+  - speaker: Niko Föhr
+    speaker_url: https://www.linkedin.com/in/nikofohr/
+    title: Optimize code or anything with an AI Autoresearch loop
+seeking_talks: lightning
