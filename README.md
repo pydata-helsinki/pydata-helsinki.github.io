@@ -55,7 +55,7 @@ registration:
   url: https://www.meetup.com/pydatahelsinki/events/123456789/
   platform: Meetup           # or Luma, pretix, ...
   opens: 2026-09-08          # optional, when RSVPs open; omit if already open
-seeking_talks: false         # optional, default true: drops the call for talks
+seeking_talks: false         # optional, default true; false drops the call for talks, lightning asks for "(perhaps lightning) talks"
 talks:                       # optional, add as the programme firms up
   - speaker: Ada Lovelace
     speaker_url: https://example.com
@@ -84,7 +84,9 @@ once RSVPs open, which bumps the event's `date_modified` in `events.json` and
 **Looking for speakers?** Upcoming event pages carry a call for talks
 pointing at Discord and the organisers' email. Set `seeking_talks: false`
 once the programme is full, or on pub nights and picnics where there are no
-talks to propose.
+talks to propose. Set `seeking_talks: lightning` when there is room only for
+short talks: the call (also on the front page) then asks for "more (perhaps
+lightning) talks".
 
 **Sponsors**: for a normal meetup the hosting venue is credited as sponsor
 automatically (any event with talks). Add an explicit `sponsor: {name, url}`

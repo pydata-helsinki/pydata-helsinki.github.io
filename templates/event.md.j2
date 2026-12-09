@@ -54,7 +54,7 @@ Attendance is free of charge.
 {% endif %}
 {% if is_upcoming and event.seeking_talks and event.status != "cancelled" %}
 
-We are looking for more talks! Propose one on
+We are looking for more {% if event.seeking_talks == "lightning" %}(perhaps lightning) {% endif %}talks! Propose one on
 [the Helsinki Python Discord](https://helsinki-python.github.io/discord) or by email to
 [pydata-helsinki-organisers@googlegroups.com](mailto:pydata-helsinki-organisers@googlegroups.com).
 See [information for speakers]({{ site_url }}/for-speakers/index.md) for ideas and practicalities.

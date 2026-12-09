@@ -191,7 +191,7 @@
     {% set next_seeking = live | selectattr("seeking_talks") | first %}
     {% if next_seeking %}
     <p>
-        We are looking for more talks, in particular for
+        We are looking for more {% if next_seeking.seeking_talks == "lightning" %}(perhaps lightning) {% endif %}talks, in particular for
         <a href="/events/{{ next_seeking.slug }}/">{{ next_seeking.title }}</a>
         on <time datetime="{{ next_seeking.machine_date }}">{{ next_seeking.display_date }}</time>!
         Propose one on <a href="https://helsinki-python.github.io/discord">the Helsinki Python Discord</a>

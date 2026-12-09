@@ -93,7 +93,7 @@ class Event:
     summary: str = ""
     notes: str = ""  # markdown, practical info shown above the schedule
     meta_description: str = ""  # short SEO text; falls back to date + venue + summary
-    seeking_talks: bool = True  # set false once the programme is full
+    seeking_talks: bool | str = True  # false once the programme is full; "lightning" if only short slots remain
     talks: list = field(default_factory=list)
     updated: datetime | None = None
     banner: str | None = None

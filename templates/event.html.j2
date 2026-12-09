@@ -115,7 +115,7 @@
     {% endif %}
 
     {% if is_upcoming and event.seeking_talks and event.status != "cancelled" %}
-    <p>We are looking for more talks! Propose one on
+    <p>We are looking for more {% if event.seeking_talks == "lightning" %}(perhaps lightning) {% endif %}talks! Propose one on
     <a href="https://helsinki-python.github.io/discord">the Helsinki Python Discord</a>
     or by email to
     <a href="mailto:pydata-helsinki-organisers@googlegroups.com">pydata-helsinki-organisers@googlegroups.com</a>.
