@@ -15,7 +15,11 @@ talks:
   - speaker: Babäk Firoozi Fooladi
     speaker_url: https://babakfi.foo/
     title: Fantastic GIS data and where to find them
-  - speaker: Niko Föhr
-    speaker_url: https://www.linkedin.com/in/nikofohr/
-    title: Optimize code or anything with an AI Autoresearch loop
-seeking_talks: lightning
+  - speaker: Aji Samudra
+    speaker_url: https://www.linkedin.com/in/aji-samudra
+    title: Title TBA
+  - speaker: Miikka Koskinen
+    speaker_url: https://miikka.me/
+    title: Title TBA
+    lightning: true
+seeking_talks: false
