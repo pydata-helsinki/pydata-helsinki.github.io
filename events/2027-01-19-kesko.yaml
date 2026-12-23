@@ -20,6 +20,6 @@ talks:
     title: Adapting an LLM to Recommend Fashion via Semantic IDs
   - speaker: Miikka Koskinen
     speaker_url: https://miikka.me/
-    title: Title TBA
+    title: A mistake I made with Iceberg compaction
     lightning: true
 seeking_talks: false
