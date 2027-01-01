@@ -26,6 +26,21 @@ scraped member count.
 - `templates/llms.txt.j2` links the markdown pages and feeds. When adding or modifying
   content pages other than individual events, consider updating `llms.txt`.
 
+## Meetabit
+
+Events are mirrored by hand to the
+[PyData Helsinki community on Meetabit](https://www.meetabit.com/communities/pydata-helsinki)
+through the Meetabit MCP server; the event YAML is the source of truth.
+
+- Check the community's existing events before creating one. An unlisted or
+  draft event is missing from public lists but still exists.
+- The event name starts with "PyData Helsinki", e.g. "PyData Helsinki at Sievo".
+- Each talk is a talk record with the speaker's name, not a line in the
+  description. Lightning talk titles start with ⚡️.
+- The description stays short. The event page on this site is attached as a
+  link, with `?utm_source=meetabit` appended.
+- A new event is a draft until published. Publishing emails nobody.
+
 ## Vendored JS libraries
 
 `assets/atcb.min.js` (add-to-calendar-button) and `assets/maplibre-gl.{js,css}`
